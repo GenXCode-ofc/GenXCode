@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GenXCode — Code. Create. Conquer.</title>
+
+  <!-- Google Fonts: Poppins (UI) + Orbitron (brand/slogan) -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="https://i.ibb.co/qL5FCJqm/Gen-XCode-Logo.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Background video -->
+  <div class="bg-video-wrap" aria-hidden="true">
+    <video id="bgVideo" autoplay muted loop playsinline>
+      <source src="https://cdn.streamable.com/video/mp4/75458p.mp4" type="video/mp4">
+    </video>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="nav-left">
+      <div class="cube-logo" title="GenXCode">
+        <img src="https://i.ibb.co/qL5FCJqm/Gen-XCode-Logo.png" alt="GenXCode Logo" />
+      </div>
+      <span class="brand">GenXCode</span>
+    </div>
+    <nav class="nav-right">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#vision" class="nav-link">Vision</a>
+      <a href="#team" class="nav-link">Team</a>
+      <button class="btn ghost" id="joinTop">Join Now</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner container">
+        <div class="badge">Join the Future of Student Tech</div>
+        <h1 class="title">GenXCode</h1>
+
+        <div class="slogan-block">
+          <div class="slogan-line" id="slogan-primary">Code. Create. Conquer.</div>
+          <div class="slogan-effect-static">Build valuable projects • Collaborate with peers • Launch your ideas</div>
+        </div>
+
+        <p class="lead">
+          GenXCode is a hands-on developer community where students design real products, learn modern tools, and ship portfolio-grade projects. We run workshops, mentorship sprints, and team challenges that turn curiosity into career-ready skills.
+        </p>
+
+        <div class="hero-ctas">
+          <button class="btn primary glow-hover" id="joinHero">Become a Member</button>
+          <a href="#about" class="btn ghost glow-hover">Explore our Programs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>What We Do</h2>
+        <p class="muted">We transform bright students into capable creators through practice, mentorship and project-driven learning.</p>
+
+        <div class="features-row">
+          <div class="feature-card glow-hover">
+            <h3>AI &amp; ML</h3>
+            <p>Hands-on mini-projects and labs — from data pipelines to model deployment — designed to create practical ML intuition.</p>
+          </div>
+          <div class="feature-card glow-hover">
+            <h3>Web3 & Blockchain</h3>
+            <p>Build secure smart contracts, decentralized apps, and get exposure to real-world tooling for distributed systems.</p>
+          </div>
+          <div class="feature-card glow-hover">
+            <h3>App Development</h3>
+            <p>End-to-end app sprints (UI → backend → deployment) so you ship polished mobile & web apps for your portfolio.</p>
+          </div>
+          <div class="feature-card glow-hover">
+            <h3>Competitive Programming & DSA</h3>
+            <p>Structured practice, peer-led contests and guided problem walkthroughs to level up algorithms and performance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section id="vision" class="section vision">
+      <div class="container">
+        <h2>Our Vision</h2>
+        <p class="muted">A student-first innovation hub that turns ideas into impact.</p>
+
+        <div class="vision-cards">
+          <div class="vision-card neon-card glow-hover">
+            <div class="vision-icon"><i data-lucide="target"></i></div>
+            <h4>President's Vision — Prathamesh Bhil</h4>
+            <p class="small">“I envision GenXCode as a launchpad where practical learning, creativity and collaboration power real products — a place where students build skills by shipping, not just by studying.”</p>
+          </div>
+
+          <div class="vision-card neon-card glow-hover">
+            <div class="vision-icon"><i data-lucide="zap"></i></div>
+            <h4>Vice President's Vision — Rohit Borgaonkar</h4>
+            <p class="small">“We aim to democratize technical mentorship — giving every member access to project mentors, code reviews, and opportunities to present at hackathons and meet industry.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Team -->
+    <section id="team" class="section team">
+      <div class="container">
+        <h2>Core Team</h2>
+        <p class="muted">Passionate students driving the club forward.</p>
+
+        <div class="team-grid">
+          <div class="member glow-hover neon-border">
+            <div class="avatar"><i data-lucide="cpu"></i></div>
+            <h4>Akash Lad</h4>
+            <p class="role">Technical Lead — Infrastructure & Systems</p>
+          </div>
+
+          <div class="member glow-hover neon-border">
+            <div class="avatar"><i data-lucide="palette"></i></div>
+            <h4>Prajwal Talole</h4>
+            <p class="role">Design Lead — Product UX & Branding</p>
+          </div>
+
+          <div class="member glow-hover neon-border">
+            <div class="avatar"><i data-lucide="server"></i></div>
+            <h4>Tejas Andhale</h4>
+            <p class="role">DevOps — CI/CD & Cloud Tooling</p>
+          </div>
+
+          <div class="member glow-hover neon-border">
+            <div class="avatar"><i data-lucide="code"></i></div>
+            <h4>Anup Ingle</h4>
+            <p class="role">Frontend Engineer — UI & Accessibility</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Us -->
+    <section id="join" class="section join-section">
+      <div class="container join-inner">
+        <div class="join-left">
+          <h2>Why Join GenXCode</h2>
+          <p class="muted">We focus on measurable growth: ship a project, win a hackathon, or land internships — whatever your goal, we support it.</p>
+          <ul class="bullets">
+            <li>Weekly sprints, workshops and live code reviews</li>
+            <li>Dedicated mentors and project lanes</li>
+            <li>Opportunities to present at events and collaborate on funded projects</li>
+          </ul>
+          <button class="btn primary glow-hover" id="joinBottom">Join Now</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container foot-inner">
+      <div class="left" style="display:flex;align-items:center;gap:10px">
+        <div class="cube-footer">
+          <img src="https://i.ibb.co/qL5FCJqm/Gen-XCode-Logo.png" alt="logo" />
+        </div>
+        <div class="brandline">
+          <strong>GenXCode</strong>
+          <span>Code. Create. Conquer.</span>
+        </div>
+      </div>
+
+      <div class="right social">
+        <a href="https://www.instagram.com/genx_code?igsh=MWZreHY3Nnd5YXJ3Mg==" target="_blank" aria-label="Instagram" rel="noopener" class="social-link glow-hover">
+          <i data-lucide="instagram"></i>
+        </a>
+        <a href="https://github.com/GenXCode-ofc" target="_blank" aria-label="GitHub" rel="noopener" class="social-link glow-hover">
+          <i data-lucide="github"></i>
+        </a>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> GenXCode Club. All rights reserved.</div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">✕</button>
+      <h3 id="joinTitle">Join GenXCode</h3>
+      <p class="muted">Fill the form below and our team will follow up — we usually reply within 48 hours.</p>
+
+      <!-- Hidden iframe target for native POST -->
+      <iframe id="formspark-target" name="formspark-target" style="display:none" title="formspark-target"></iframe>
+
+      <!-- Native POST to Formspark (single request to hidden iframe) -->
+      <form id="joinForm" class="join-form" action="https://submit-form.com/NIZg68WOV" method="POST" target="formspark-target" autocomplete="on" novalidate>
+        <label><span>Name</span>
+          <input id="name" type="text" name="name" placeholder="Your full name (e.g., Priya Sharma)" required>
+        </label>
+
+        <label><span>Email</span>
+          <input id="email" type="email" name="email" placeholder="you@college.edu" required>
+        </label>
+
+        <label><span>Phone No</span>
+          <input id="phone" type="tel" name="phone" placeholder="+91 98xxxxxxxx" pattern="[0-9+ ()-]{7,20}" required>
+        </label>
+
+        <label><span>Why do you want to join?</span>
+          <textarea id="why" name="why" rows="3" placeholder="Briefly tell us what you want to learn or build (2–3 lines)" required></textarea>
+        </label>
+
+        <label><span>Department</span>
+          <input id="dept" type="text" name="dept" placeholder="e.g., CSE, AIML, IT, ECE" required>
+        </label>
+
+        <div class="form-actions">
+          <!-- IMPORTANT: native submit button -->
+          <button id="submitBtn" type="submit" class="btn primary">Submit</button>
+          <button type="button" class="btn ghost" id="cancelForm">Cancel</button>
+        </div>
+
+        <div class="form-result" id="formResult" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
